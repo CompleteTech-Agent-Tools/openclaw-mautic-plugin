@@ -1,0 +1,5 @@
+for: CompleteTech-Agent-Tools/openclaw-mautic-plugin
+subtitle: Policy-gated Mautic CRM tools for OpenClaw
+chips:
+  key:
+  - Mautic 7.x

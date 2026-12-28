@@ -1,22 +1,68 @@
 {
- "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
- "fingerprint": "7118cd28c4716d6ea38acb1dff1f817a8c445cd0868df1e3848e5fa44857f9f5",
+ "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+ "evidence": {
+  "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+  "inputs": {
+   "description": "Manage Mautic CRM from OpenClaw with typed API tools, webhook trigger discovery and policy-gated maintenance commands.",
+   "icon_sha256": "c8b2eccd5401885f4d3b732c1ec1a62b92a4a0ecc2e636cc3cc48442db6e267f",
+   "language": "JavaScript",
+   "license": "MIT",
+   "override_sha256": "be4f23d0111a748452de2a8982e95abcc7e762921278e2ffcb2a5defa9784ea0",
+   "owner": "CompleteTech-Agent-Tools",
+   "repo": "openclaw-mautic-plugin",
+   "topics": [
+    "clawhub",
+    "complete-tech-ai-research",
+    "completetech",
+    "crm",
+    "mautic",
+    "mautic-api",
+    "openclaw",
+    "openclaw-plugin",
+    "plugin",
+    "webhooks"
+   ],
+   "type": "plugin",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "a0c45bf3207e719fa34235275cb08abb49724335095d142757d8731ff2ed433a"
+   },
+   "docs/images/banner.png": {
+    "sha256": "283c3453c295a74243758972dd79b90c2c9083b5727375fe63bd9a2c8690ef34"
+   },
+   "docs/images/card.svg": {
+    "sha256": "f93e69ddc0d10ded1e613d9935711c96f0d39668bff755da17787c9c6f0d6856"
+   },
+   "docs/openclaw-mautic-control.png": {
+    "sha256": "51e084474e2642c7276ecc912f61cce79600f802efb166279954294a54343b94"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "abfefd1445df7f0022adf987cf39f0c9bd8d9b3cc6829615d52fab45be50c3c3",
  "inputs": {
-  "description": "OpenClaw plugin for controlled Mautic CRM operations: typed API tools, webhooks and guarded maintenance",
-  "icon_sha256": null,
+  "description": "Manage Mautic CRM from OpenClaw with typed API tools, webhook trigger discovery and policy-gated maintenance commands.",
+  "icon_sha256": "c8b2eccd5401885f4d3b732c1ec1a62b92a4a0ecc2e636cc3cc48442db6e267f",
   "language": "JavaScript",
   "license": "MIT",
-  "override_sha256": null,
-  "owner": "CompleteTech-LLC-AI-Research",
+  "override_sha256": "be4f23d0111a748452de2a8982e95abcc7e762921278e2ffcb2a5defa9784ea0",
+  "owner": "CompleteTech-Agent-Tools",
   "repo": "openclaw-mautic-plugin",
   "topics": [
    "clawhub",
    "complete-tech-ai-research",
+   "completetech",
    "crm",
    "mautic",
    "mautic-api",
    "openclaw",
    "openclaw-plugin",
+   "plugin",
    "webhooks"
   ],
   "type": "plugin",
@@ -24,23 +70,23 @@
  },
  "outputs": {
   "banner.png": {
-   "bytes": 94357,
+   "bytes": 142108,
    "chips": [
     {
      "box": [
       520,
-      240.8,
-      89.0,
+      241.5,
+      123.7,
       38
      ],
      "kind": "key",
-     "source": "type",
-     "text": "Plugin"
+     "source": "override",
+     "text": "Mautic 7.x"
     },
     {
      "box": [
-      621.0,
-      240.8,
+      655.7,
+      241.5,
       130.7,
       38
      ],
@@ -50,8 +96,8 @@
     },
     {
      "box": [
-      763.7,
-      240.8,
+      798.4,
+      241.5,
       191.5,
       38
      ],
@@ -61,8 +107,8 @@
     },
     {
      "box": [
-      967.1,
-      240.8,
+      1001.8,
+      241.5,
       63.6,
       38
      ],
@@ -71,21 +117,43 @@
      "text": "MIT"
     }
    ],
-   "fingerprint": "7118cd28c4716d6ea38acb1dff1f817a8c445cd0868df1e3848e5fa44857f9f5",
-   "icon_source": "org-mark",
+   "fingerprint": "abfefd1445df7f0022adf987cf39f0c9bd8d9b3cc6829615d52fab45be50c3c3",
+   "icon_source": "repo",
    "px": [
-    1280,
-    360
+    2560,
+    720
    ],
    "repository_id": 1248537028,
-   "scale": 1,
-   "sha256": "05321129fc697fd159c190796dda0d8600176fc1bd8dbafb5879836bbf81f3d0"
+   "scale": 2,
+   "sha256": "283c3453c295a74243758972dd79b90c2c9083b5727375fe63bd9a2c8690ef34"
   },
   "card.svg": {
-   "bytes": 23674,
-   "fingerprint": "7118cd28c4716d6ea38acb1dff1f817a8c445cd0868df1e3848e5fa44857f9f5",
+   "bytes": 27809,
+   "fingerprint": "abfefd1445df7f0022adf987cf39f0c9bd8d9b3cc6829615d52fab45be50c3c3",
    "repository_id": 1248537028,
-   "sha256": "1678f56272bc53db229b58b42a83e4f74d5e86d402b794df9620f29bd43898d4"
+   "sha256": "f93e69ddc0d10ded1e613d9935711c96f0d39668bff755da17787c9c6f0d6856"
+  }
+ },
+ "provenance": {
+  "fingerprint": "abfefd1445df7f0022adf987cf39f0c9bd8d9b3cc6829615d52fab45be50c3c3",
+  "first_run_at": "2026-12-28T23:04:06Z",
+  "last_changed_at": "2026-12-28T23:04:06Z",
+  "last_run_at": "2026-12-28T23:04:06Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "docs/images/banner.png",
+   "docs/images/card.svg",
+   "docs/openclaw-mautic-control.png"
+  ],
+  "target": {
+   "id": "CompleteTech-Agent-Tools/openclaw-mautic-plugin",
+   "kind": "repo"
   }
  },
  "schema": 1,
